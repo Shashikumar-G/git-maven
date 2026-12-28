@@ -4,9 +4,9 @@
 <html>
 <head>
 <style>
-body {background-color: pink}
+body {background-color: green}
 h1   {color: blue;}
-p    {color: greenyellow;}
+p    {color: purple;}
 </style>
 </head>
 <body>
